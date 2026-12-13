@@ -1,0 +1,28 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "SlyCooperThievesinTime",
+  "creator": "AwsomeBinary",
+  "filler_item_name": "Coins",
+  "_comment": "The filler item can be either Coins or Time, but either way they won't do anything in the Manual Version.",
+  "starting_items": [
+    {
+      "items": ["Sly"],
+      "_comment": "Because Sly is required for the first Job of every Episode, it makes sense to simply make him the default character the player always starts out with. Possibly will eventually make an option to let the starting character be choosable or random. (maybe, since it is possible that this is already covered by the default .yaml handles.) ... Another possible Option that might be able to be implemented is splitting the Playable Characters into all of the various Episodes, so there'd be 6 Sly, Murray, & Bentley Items, 1 for each Episode, plus 5 Carmelita Items for the 5 Episodes she's playable in, while each of the Ancestors will have 2 Items each, one for their own Episode and 1 for the Epilogue (though maybe these COULD be progressive, idk). This would likely require making 1 of the Starting Character Items given to the player match the Starting Episode Item given to them as well, since simply having a single Playable Sly Item wouldn't be enough to gaurantee playability from the start anymore. (IDK how good of an idea this would be, or if it would even be possible to do, but whether it is or not, this is most certainly an idea for much, MUCH later in development.)"
+    },
+    {
+      "item_categories": ["Episode"],
+      "random": 1,
+      "_comment": "Eventually make this into an option for the player to configure (maybe, since it is possible that this is already covered by the default .yaml handles)"
+    },
+    {
+      "item_categories": ["Character"],
+      "random": 2,
+      "_comment": "Eventually make this into an option for the player to configure (maybe, since it is possible that this is already covered by the default .yaml handles)"
+    },
+    {
+      "item_categories": ["Useful"],
+      "random": 1,
+      "_comment": "Eventually turn this into an option (maybe, since it is possible that this is already covered by the default .yaml handles)"
+    }
+  ]
+}

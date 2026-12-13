@@ -1,0 +1,316 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Paris": {
+    "connects_to": [
+      "Turning Japanese",
+      "Go West Young Raccoon",
+      "Clan of the Cave Raccoon",
+      "Of Mice and Mechs",
+      "Forty Thieves",
+      "Paris - I Smell A Rat",
+      "Paris - Déjà Vu All Over Again!"
+    ],
+    "starting": true,
+    "requires": "|Eiffel Tower|"
+  },
+  "Paris - I Smell A Rat": {
+    "requires": "|Sly| AND |Bentley| AND |Murray|"
+  },
+  "Paris - Déjà Vu All Over Again!": {
+    "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|"
+  },
+
+  "Turning Japanese": {
+    "connects_to": [
+      "Paris",
+      "Go West Young Raccoon",
+      "Clan of the Cave Raccoon",
+      "Of Mice and Mechs",
+      "Forty Thieves",
+      "Turning Japanese - Photo Op"
+    ],
+    "starting": true,
+    "requires": "|Samurai Dagger|"
+  },
+  "Turning Japanese - Photo Op": {
+    "connects_to": [
+      "Turning Japanese - Breakout!"
+    ],
+    "requires": "|Sly|"
+  },
+  "Turning Japanese - Breakout!": {
+    "connects_to": [
+      "Turning Japanese - Sushi House Startup"
+    ],
+    "requires": "|Sly| AND |Samarai Costume|"
+  },
+  "Turning Japanese - Sushi House Startup": {
+    "connects_to": [
+      "Turning Japanese - Something's Fishy",
+      "Turning Japanese - Pretty in Pinker"
+    ],
+    "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+  },
+  "Turning Japanese - Something's Fishy": {
+    "connects_to": [
+      "Turning Japanese - Tiger Tail",
+      "Turning Japanese - Spiked Sushi"
+    ],
+    "requires": "|Murray| AND |Bentley|"
+  },
+  "Turning Japanese - Pretty in Picker": {
+    "connects_to": [
+      "Turning Japanese - Tiger Tail",
+      "Turning Japanese - Spiked Sushi"
+    ],
+    "requires": "|Rioichi| AND |Bentley| AND |Murray|"
+  },
+  "Turning Japanese - Tiger Tail": {
+    "connects_to": [
+      "Turning Japanese - Altitude Sickness"
+    ],
+    "requires": "|Bentley| AND |Murray|"
+  },
+  "Turning Japanese - Spiked Sushi": {
+    "connects_to": [
+      "Turning Japanese - Altitude Sickness"
+    ],
+    "requires": "|Rioichi|"
+  },
+  "Turning Japanese - Altitude Sickness": {
+    "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+  },
+
+  "Go West Young Raccoon": {
+    "connects_to": [
+      "Turning Japanese",
+      "Paris",
+      "Clan of the Cave Raccoon",
+      "Of Mice and Mechs",
+      "Forty Thieves",
+      "Go West Young Raccoon - Under Arrest"
+    ],
+    "starting": true,
+    "requires": "|Old Sheriff Badge|"
+  },
+  "Go West Young Raccoon - Under Arrest": {
+    "connects_to": [
+      "Go West Young Raccoon - Jailhouse Blues"
+    ],
+    "requires": "|Sly|"
+  },
+  "Go West Young Raccoon - Jailhouse Blues": {
+    "connects_to": [
+      "Go West Young Raccoon - Cooper for Hire"
+    ],
+    "requires": "|Bentley| AND |Sly| AND |Jailbird Costume| AND |Paraglider|"
+  },
+  "Go West Young Raccoon - Cooper for Hire": {
+    "connects_to": [
+      "Go West Young Raccoon - Saloon Bug"
+    ],
+    "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+  },
+  "Go West Young Raccoon - Saloon Bug": {
+    "connects_to": [
+      "Go West Young Raccoon - Blind Date"
+    ],
+    "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+  },
+  "Go West Young Raccoon - Blind Date": {
+    "connects_to": [
+      "Go West Young Raccoon - Jail Break"
+    ],
+    "requires": "|Tennessee Kid|"
+  },
+  "Go West Young Raccoon - Jail Break": {
+    "connects_to": [
+      "Go West Young Raccoon - Grand Key Larceny"
+    ],
+    "requires": "|Tennessee Kid| AND |Carmelita|"
+  },
+  "Go West Young Raccoon - Grand Key Larceny": {
+    "connects_to": [
+      "Go West Young Raccoon - Operation: Gold Digger"
+    ],
+    "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+  },
+  "Go West Young Raccoon - Operation: Gold Digger": {
+    "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+  },
+
+  "Clan of the Cave Raccoon": {
+    "connects_to": [
+      "Turning Japanese",
+      "Go West Young Raccoon",
+      "Paris",
+      "Of Mice and Mechs",
+      "Forty Thieves",
+      "Clan of the Cave Raccoon - Stone Age Revonnaissance"
+    ],
+    "starting": true,
+    "requires": "|Australian Fossil Necklace|"
+  },
+  "Clan of the Cave Raccoon - Stone Age Revonnaissance": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Unexpected Ties"
+    ],
+    "requires": "|Sly|"
+  },
+  "Clan of the Cave Raccoon - Unexpected Ties": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Getting Stronger"
+    ],
+    "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+  },
+  "Clan of the Cave Raccoon - Getting Stronger": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Going Up"
+    ],
+    "requires": "|Bob|"
+  },
+  "Clan of the Cave Raccoon - Going Up": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Starving Starving Hippo"
+    ],
+    "requires": "|Murray| AND |Bob|"
+  },
+  "Clan of the Cave Raccoon - Starving Starving Hippo": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Ice Ice Bentley"
+    ],
+    "requires": "|Murray|"
+  },
+  "Clan of the Cave Raccoon - Ice Ice Bentley": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Duty Calls"
+    ],
+    "requires": "|Bentley|"
+  },
+  "Clan of the Cave Raccoon - Duty Calls": {
+    "connects_to": [
+      "Clan of the Cave Raccoon - Operation: Jurassic Thievery"
+    ],
+    "requires": "|Sly|"
+  },
+  "Clan of the Cave Raccoon - Operation: Jurassic Thievery": {
+    "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+  },
+  
+  "Of Mice and Mechs": {
+    "connects_to": [
+      "Turning Japanese",
+      "Go West Young Raccoon",
+      "Clan of the Cave Raccoon",
+      "Paris",
+      "Forty Thieves",
+      "Of Mice and Mechs - Shopping Spree"
+    ],
+    "starting": true,
+    "requires": "|Grizz's Crown|"
+  },
+  "Of Mice and Mechs - Shopping Spree": {
+    "connects_to": [
+      "Of Mice and Mechs - Juggling Act"
+    ],
+    "requires": "|Sly| AND |Bentley|"
+  },
+  "Of Mice and Mechs - Juggling Act": {
+    "connects_to": [
+      "Of Mice and Mechs - Cane Swipe"
+    ],
+    "requires": "|Sly| AND |Archer Costume|"
+  },
+  "Of Mice and Mechs - Cane Swipe": {
+    "connects_to": [
+      "Of Mice and Mechs - Eye in the Sky"
+    ],
+    "requires": "|Sly|"
+  },
+  "Of Mice and Mechs - Eye in the Sky": {
+    "connects_to": [
+      "Of Mice and Mechs - Mechanical Menace"
+    ],
+    "requires": "|Sir Galleth|"
+  },
+  "Of Mice and Mechs - Mechanical Menace": {
+    "connects_to": [
+      "Of Mice and Mechs - Short Supply"
+    ],
+    "requires": "|Sir Galleth| AND |Carmelita|"
+  },
+  "Of Mice and Mechs - Short Supply": {
+    "connects_to": [
+      "Of Mice and Mechs - Shell Shocked Heart"
+    ],
+    "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+  },
+  "Of Mice and Mechs - Shell Shocked Heart": {
+    "connects_to": [
+      "Of Mice and Mechs - Hard Target"
+    ],
+    "requires": "|Sly| AND |Bentley|"
+  },
+  "Of Mice and Mechs - Hard Target": {
+    "connects_to": [
+      "Of Mice and Mechs - Operation: Mousetrap"
+    ],
+    "requires": "|Sly| AND |Sire Galleth| AND |Archer Costume|"
+  },
+  "Of Mice and Mechs - Operation: Mousetrap": {
+    "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Sir Galleth| AND |Carmelita| AND |Bentley|"
+  },
+
+  "Forty Thieves": {
+    "connects_to": [
+      "Turning Japanese",
+      "Go West Young Raccoon",
+      "Clan of the Cave Raccoon",
+      "Of Mice and Mechs",
+      "Paris",
+      "Forty Thieves - Lost and Found"
+    ],
+    "starting": true,
+    "requires": "|Gold Arabian Coin|"
+  },
+  "Forty Thieves - Lost and Found": {
+    "connects_to": [
+      "Forty Thieves - Open Sesame"
+    ],
+    "requires": "|Sly|"
+  },
+  "Forty Thieves - Open Sesame": {
+    "connects_to": [
+      "Forty Thieves - Rug Rats"
+    ],
+    "requires": "|Sly| AND |Thief Costume|"
+  },
+  "Forty Thieves - Rug Rats": {
+    "connects_to": [
+      "Forty Thieves - Copy Cats",
+      "Forty Thieves - Up in Smoke"
+    ],
+    "requires": "|Salim Al-Kupar| AND |Bentley|"
+  },
+  "Forty Thieves - Copy Cats": {
+    "connects_to": [
+      "Forty Thieves - Heavy Metal Meltdown"
+    ],
+    "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+  },
+  "Forty Thieves - Up in Smoke": {
+    "connects_to": [
+      "Forty Thieves - Heavy Metal Meltdown"
+    ],
+    "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+  },
+  "Forty Thieves - Heavy Metal Meltdown": {
+    "connects_to": [
+      "Forty Thieves - All Rolled Up!"
+    ],
+    "requires": "|Salim Al-Kupar| AND |Bentley|"
+  },
+  "Forty Thieves - All Rolled Up!": {
+    "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+  }
+}

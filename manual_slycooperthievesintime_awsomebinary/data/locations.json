@@ -1,0 +1,3594 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "_comment": "Add Trohpy Locations later",
+  "data": [
+    {
+      "name": "1 Clue Bottle - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "2 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "3 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "4 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "5 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "6 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "7 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "8 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "9 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "10 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "11 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "12 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "13 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "14 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "15 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "16 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "17 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "18 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "19 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"]
+    },
+    {
+      "name": "20 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "21 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "22 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "23 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "24 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "25 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "26 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "27 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "28 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "29 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "30 Clue Bottles - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    
+    {
+      "name": "1 Clue Bottle - Go West Young Raccoon",
+      "region": "Go West Young Raccoon",
+      "category": ["Clue Bottle"]
+    }
+    
+    {
+      "name": "1 Clue Bottle - Clan of the Cave Raccoon",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "2 Clue Bottles - Clan of the Cave Raccoon",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Clue Bottle"],
+      "requires": "|Sly|"
+    }
+    
+    {
+      "name": "1 Clue Bottle - Of Mice and Mechs",
+      "region": "Of Mice and Mechs",
+      "category": ["Clue Bottle"]
+    }
+    
+    {
+      "name": "1 Clue Bottle - Forty Thieves",
+      "region": "Forty Thieves",
+      "category": ["Clue Bottle"]
+    }
+
+    {
+      "name": "Golden Teapot - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"]
+    },
+    {
+      "name": "The Ninja Cookbook - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"]
+    },
+    {
+      "name": "Jade Samurai Helmet - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"]
+    },
+    {
+      "name": "Jade Peach - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"]
+    },
+    {
+      "name": "Lucky Neko - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "Meditation Turtle - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "Gyro Slicer 2000 - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| OR |Rioichi|"
+    },
+    {
+      "name": "Dragon Claw Statue - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "Samurai Warrior - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "Raccoon Daruma - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "Golden Lion Statue - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| AND |Sabertooth Costume| AND |Archer Costume|"
+    },
+    {
+      "name": "Tales of a Samurai Hippo Commic - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Treasure"],
+      "requires": "|Sly| AND |Archer Costume| AND |Thief Costume|"
+    },
+
+    {
+      "name": "Safe - Turning Japanese",
+      "region": "Turning Japanese",
+      "category": ["Safe"],
+      "requires": "|Clue Bottle - Turning Japanese:30|"
+    },
+
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Sly Mask #1",
+      "region": "Paris - Déjà Vu All Over Again!",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Hub World - Sly Mask #1",
+      "region": "Turning Japanese",
+      "category": ["Sly Mask"],
+      "requires": "|Rioichi|"
+    },
+    {
+      "name": "TJ - Hub World - Sly Mask #2",
+      "region": "Turning Japanese",
+      "category": ["Sly Mask"],
+      "requires": "|Rioichi|"
+    },
+    {
+      "name": "TJ - Breakout! - Sly Mask #1",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Breakout! - Sly Mask #2",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Sushi House Startup - Sly Mask #1",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Sushi House Startup - Sly Mask #2",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Something's Fishy - Sly Mask",
+      "region": "Turning Japanese - Something's Fishy Job",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Pretty in Pinker - Sly Mask",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Altitude Sickness - Sly Mask #1",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "TJ - Altitude Sickness - Sly Mask #2",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Sly Mask"],
+      "_comment": "Add 50 more Sly Masks. Also, Eventually turn this into an option for these Locations to either be treated as 'Progression' or Individually (So either '10 Sly Masks' OR 'Sly Mask - Altitude Sickness 2'). Go with whichever is easiest to implement first and add in the other Option later."
+    },
+    {
+      "name": "Turning Japanese - Arcade Machine Sly Mask",
+      "region": "Turning Japanese",
+      "category": ["Sly Mask", "Hideout Game"],
+      "requires": "|@Treasure (TJ):12|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Sly Mask",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Sly Mask #1",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Sly Mask #2",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Saloon Bug - Sly Mask",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Jail Break - Sly Mask",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Sly Mask #1",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Sly Mask #2",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "Go West Young Raccoon - Arcade Machine Sly Mask",
+      "region": "Go West Young Raccoon",
+      "category": ["Sly Mask", "Hideout Game"],
+      "requires": "|@Treasure (GWYR):12|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Sly Mask",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "CCR - Going Up - Sly Mask",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Sly Mask",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Sly Mask #1",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Sly Mask #2",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Arcade Machine Sly Mask",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Sly Mask", "Hideout Game"],
+      "requires": "|@Treasure (CCR):12|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Sly Mask #1",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Sly Mask #2",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "OMM - Juggling Act - Sly Mask",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Sly Mask"],
+      "_comment": "IDK how to get this Sly Mask right at the start of the tent. Need to look into how to get it."
+    },
+    {
+      "name": "Of Mice and Mechs - Arcade Machine Sly Mask",
+      "region": "Of Mice and Mechs",
+      "category": ["Sly Mask", "Hideout Game"],
+      "requires": "|@Treasure (OMM):12|"
+    },
+    {
+      "name": "FT - Rug Rats - Sly Mask",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "FT - Copy Cats - Sly Mask",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "FT - Heavy Metal Meltdown - Sly Mask",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Sly Mask"]
+    },
+    {
+      "name": "Forty Thieves - Arcade Machine Sly Mask",
+      "region": "Forty Thieves",
+      "category": ["Sly Mask", "Hideout Game"],
+      "requires": "|@Treasure (FT):12|"
+    },
+
+    {
+      "name": "Mask and Stripes Forever Trophy",
+      "category": ["Trophy", "Platinum Trophy"],
+      "requires": "|Clue Bottle - Turning Japanese:30| AND |Clue Bottle - Go West Young Raccoon:30| AND |Clue Bottle - Clan of the Cave Raccoon:30| AND |Clue Bottle - Of Mice and Mechs:30| AND |Clue Bottle - Forty Thieves:30| AND |Coins:2|",
+      "_comment": "Add Trophies here! Also, Eventually turn these into an option for these Locations to either be treated as 'Progression' or Individually (So either '10 Copper Trophies' OR '[INSERT TROPHY NAME HERE]). Go with whichever is easiest to implement first and add in the other Option later."
+    },
+    {
+      "name": "Family Matters Trophy",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Low Calorie Sushi Trophy",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Play it Safe Trophy",
+      "region": "Turning Japanese",
+      "category": ["Trophy", "Bronze Trophy", "Safe"],
+      "requires": "|Clue Bottle - Turning Japanese:30|"
+    },
+    {
+      "name": "Gunslinger Trophy",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event"
+    },
+    {
+      "name": "Dust Bunnies Trophy",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Put It In Your 401K Trohpy",
+      "region": "Go West Young Raccoon",
+      "category": ["Trophy", "Bronze Trophy", "Safe"],
+      "requires": "|Clue Bottle - Go West Young Raccoon:30|"
+    },
+    {
+      "name": "Bigfoot For Real Trophy",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Bearcicle Trophy",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Savings Account Trophy",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Trophy", "Bronze Trophy", "Safe"],
+      "requires": "|Clue Bottle - Clan of the Cave Raccoon:30|"
+    },
+    {
+      "name": "Boom Stick Trophy",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "I believe the Time Is Now Trophy",
+      "region": "Of Mice and Mechs - Operation: Mousetrap",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Zenny, Gil, or Just Loot Trophy",
+      "region": "Of Mice and Mechs",
+      "category": ["Trophy", "Bronze Trophy", "Safe"],
+      "requires": "|Clue Bottle - Of Mice and Mechs:30|"
+    },
+    {
+      "name": "I Need A Mouse Trap Trophy",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Keep Your Turban On Trophy",
+      "region": "Forty Thieves - ",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event"
+    },
+    {
+      "name": "Home Sick Trophy",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Check Please Trophy",
+      "region": "Forty Thieves",
+      "category": ["Trophy", "Bronze Trophy", "Safe"],
+      "requires": "|Clue Bottle - Forty Thieves:30|"
+    },
+    {
+      "name": "Online Shopping Trophy",
+      "category": ["Trophy", "Bronze Trophy", "ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "Sparrow Approves Trophy",
+      "category": ["Trophy", "Bronze Trophy"]
+    },
+    {
+      "name": "Wardrobe Malfunction Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Costume"],
+      "requires": "|Samurai Costume| OR |Jailbird Costume| OR |Sabertooth Costume| OR |Archer Costume| OR |Thief Costume|"
+    },
+    {
+      "name": "Costume Party Trophy",
+      "category": ["Trophy", "Silver Trophy", "Costume"],
+      "requires": "|Samurai Costume| AND |Jailbird Costume| AND |Sabertooth Costume| AND |Archer Costume| AND |Thief Costume|"
+    },
+    {
+      "name": "Cooper Calling Card Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Sly Mask"],
+      "requires": "|Sly Mask:1|"
+    },
+    {
+      "name": "Oh Look It's Shiny Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Pickpocket Loot"],
+      "requires": "|@Pickpocket Loot:10|",
+      "_comment": "This is ACTUALLY going to trigger when the player pickpockets 10 unique pieces of loot, not when we recieve 10 loot items, but for now this is fine. Otherwise, the logic will say that this requires 3 of the 5 non-Paris Episodes & an appropreate playable character in each of those episodes that can pickpocket."
+    },
+    {
+      "name": "Child Of the 80's Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasure - (TJ):12| OR |@Treasure - (GWYR):12| OR |@Treasure - (CCR):12| OR |@Treasure - (OMM):12| OR |@Treasure - (FT):12|"
+    },
+    {
+      "name": "What's Behind Door Number One? Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Treasure", "Costume"],
+      "requires": "(|Samurai Dagger| OR |Old Sheriff Badge| OR |Australian Fossil Necklace| OR |Grizz's Crown| OR |Gold Arabian Coin|) AND (|Samurai Costume| OR |Jailbird Costume| OR |Sabertooth Costume| OR |Archer Costume| OR |Thief Costume|)"
+    },
+    {
+      "name": "Arcade Operator Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasure - (TJ):12| OR |@Treasure - (GWYR):12| OR |@Treasure - (CCR):12| OR |@Treasure - (OMM):12| OR |@Treasure - (FT):12|"
+    },
+    {
+      "name": "Clockwerk Collector Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Treasure"],
+      "requires": "|@Treasure:20|"
+    },
+    {
+      "name": "Apollo Wins Trophy",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event"
+    },
+    {
+      "name": "Get To the Chopper Trophy",
+      "region": "Forty Thieves - Up in Smoke",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "The Cooper Open Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Hideout Game", "Table Tennis"],
+      "requires": "|Sly| AND |Eiffel Tower| AND |Samurai Dagger| AND |Old Sheriff Badge| AND |Australian Fossil Necklace| AND |Grizz's Crown| AND |Gold Arabian Coin|"
+    },
+    {
+      "name": "Cheers Trophy",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Trophy", "Bronze Trophy", "Job"]
+    },
+    {
+      "name": "Navigate Like Drake Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Eiffel Tower| AND |Samurai Dagger| AND |Old Sheriff Badge| AND |Australian Fossil Necklace| AND |Grizz's Crown| AND |Gold Arabian Coin|",
+      "_comment": "Copy the Platinum Trophy requirements here"
+    },
+    {
+      "name": "Hubba Hubba Trophy",
+      "region": "Forty Thieves - ",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event"
+    },
+    {
+      "name": "Lunch Money Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Murray|"
+    },
+    {
+      "name": "Unexpected Package Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "Waddle Waddle Trophy",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Carmelita|"
+    },
+    {
+      "name": "Airborne Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Sly| AND |Paraglider|"
+    },
+    {
+      "name": "Ancient Warefare 3 Trophy",
+      "region": "Go West Young Raccoon",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "Crazed Climber Trophy",
+      "region": "Of Mice and Mechs - ",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event"
+    },
+    {
+      "name": "Golden Arrow Trophy",
+      "region": "Forty Thieves - ",
+      "category": ["Trophy", "Bronze Trophy", "Job"],
+      "_comment": "Figure out the correct Job for this event (I have NO IDEA for this one!)"
+    },
+    {
+      "name": "Downgrade Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "|@Treasure:60|",
+      "_comment": "Figure out ALL of the possible Alter Ego levels that this could be done with. For now, requires all 60 treasures"
+    },
+    {
+      "name": "Radical Ninja Trophy",
+      "category": ["Trophy", "Bronze Trophy"],
+      "requires": "(|Sly| AND |Silent Obliteration|) OR |Rioichi|",
+      "_comment": "Confirm if Silent Obliteration is required for this Trophy or not"
+    },
+    {
+      "name": "PayDay Trophy",
+      "region": "Paris - Déjà Vu All Over Again!",
+      "category": ["Trophy", "Silver Trophy", "ThiefNet"],
+      "requires": "|Coins:12|"
+    },
+    {
+      "name": "Hero Tech Trophy",
+      "category": ["Trophy", "Bronze Trophy", "Cosmetic"],
+      "requires": "|Ratchet's Wrench| OR |Cole's Amp|",
+      "_comment": "Determine if this unlocks after Ratchet's Wrench or Cole's Amp or either"
+    },
+    {
+      "name": "Cloud City Trophy",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Trophy", "Silver Trophy", "Job"]
+    },
+    {
+      "name": "Hassan Would Be Proud Trophy",
+      "category": ["Trophy", "Silver Trophy", "Pickpocket Loot"],
+      "requires": "|@Pickpocket Loot:18|"
+    },
+    {
+      "name": "Quarter Crucher Trophy",
+      "category": ["Trophy", "Silver Trophy", "Arcade Machine"],
+      "requires": "|@Treasure:60|"
+    },
+    {
+      "name": "Mark Your Territory Trophy",
+      "category": ["Trophy", "Gold Trophy", "Sly Mask"],
+      "requires": "|@Sly Mask:60|"
+    },
+    {
+      "name": "8-Bit Bentley Style Trophy",
+      "category": ["Trophy", "Gold Trophy", "Arcade Machine"],
+      "requires": "|@Treasure:60|"
+    },
+    {
+      "name": "Final Chapter? Trophy",
+      "category": ["Trophy", "Gold Trophy", "Arcade Machine"],
+      "requires": "|Samurai Dagger| AND |Old Sheriff Badge| AND |Australian Fossil Necklace| AND |Grizz's Crown| AND |Gold Arabian Coin|",
+      "_comment": "Also requires every requirement from all of the final boss Jobs of every Episode."
+    },
+
+    {
+      "name": "Extra Unlockable 1 (EITHER 5 Sly Masks OR Pre-Order Bonus Starting Item)",
+      "category": ["Extra", "Unlockable", "Starting Item"],
+      "requires": "|Sly Mask:5|",
+      "_comment": "Eventually turn this into an option (maybe, since it is possible that this is already covered by the default .yaml handles, but b/c this deals with the Extras Menu & the number of Sly Masks this might still be decided by our own in-APWorld logic)"
+    },
+    {
+      "name": "Extra Unlockable 2 (EITHER 10 Sly Masks OR Pre-Order Bonus Starting Item)",
+      "category": ["Extra", "Unlockable", "Starting Item"],
+      "requires": "|Sly Mask:10|",
+      "_comment": "Eventually turn this into an option (maybe, since it is possible that this is already covered by the default .yaml handles, but b/c this deals with the Extras Menu & the number of Sly Masks this might still be decided by our own in-APWorld logic)"
+    },
+    {
+      "name": "Extra Unlockable 3 (15 Sly Masks)",
+      "category": ["Extra", "Unlockable"],
+      "requires": "|Sly Mask:15|"
+    },
+    {
+      "name": "Extra Unlockable 4 (20 Sly Masks)",
+      "category": ["Extra", "Unlockable"],
+      "requires": "|Sly Mask:20|"
+    },
+    {
+      "name": "Extra Unlockable 5 (EITHER 30 Sly Masks OR Pre-Order Bonus Starting Item)",
+      "category": ["Extra", "Unlockable", "Starting Item"],
+      "requires": "|Sly Mask:30|",
+      "_comment": "Eventually turn this into an option (maybe, since it is possible that this is already covered by the default .yaml handles, but b/c this deals with the Extras Menu & the number of Sly Masks this might still be decided by our own in-APWorld logic)"
+    },
+    {
+      "name": "Extra Unlockable 6 (40 Sly Masks)",
+      "category": ["Extra", "Unlockable"],
+      "requires": "|Sly Mask:40|"
+    },
+    {
+      "name": "Extra Unlockable 7 (50 Sly Masks)",
+      "category": ["Extra", "Unlockable"],
+      "requires": "|Sly Mask:50|"
+    },
+    {
+      "name": "Extra Unlockable 8 (60 Sly Masks)",
+      "category": ["Extra", "Unlockable"],
+      "requires": "|Sly Mask:60|",
+      "_comment": "For all of these Extra Unlockables, would be nice to eventually make the Pre-Order Bonus that are basically free starting Items be configurable to either be random or choosable between these 8 Locations, so that it is not always numbers 1, 2, & 5 that are unlocked for free and could instead be, say 6, 7, & 8 for example. (Another possible option is to make it so that any 'extra' Sly Mask Items are changed to be 'Progression (Skip Balancing)' instead of just Progression, like w/ the above example Masks numbers 31-60 would get this change; and if the free unlocks were instead 5, 15, & 60 then numbers 51-60 would turn into skip balancing.)"
+    },
+
+    {
+      "name": "Paris - I Smell A Rat - Break into the museum",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Reach the skylight",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Pickpocket the key",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Kill the rat guard",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Unlock the skylight",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Reach the control room",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Shut down security system",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Hack the computer",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Fight your way to the warehouse",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Destroy the junction boxes",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "Paris - I Smell A Rat - Make your escape?",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not (will likely remove)"
+    },
+    {
+      "name": "Paris - I Smell A Rat",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley| AND |Murray|",
+      "_comment": "The 'requires' section on these Jobs & Tasks Locations may not be needed here as they are basically redundant with the requirements from the Regions they are a part of. But just to be safe, I'm going to include them here as well anyway."
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Chalktalk?",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Rescue Carmelita",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "Currently debating on if Carmelita should be a requirement for this Job or not. I'm currently 50/50 on it."
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Recover ancestor canes 1",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Defeat the guards 1",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Recover ancestor canes 2",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "This Goal COULD either be just a single Goal or two Goals in one. Will want to look at it with the Custom Debug Menu, but considering how I've decided to handle duplicate Tasks/Goals in Ep5's Copy Cats Job, this distinction probably won't matter in the end."
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Defeat the guards 2",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Recover ancestor canes 3",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "Same as Recover ancestor canes 2"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Defeat the guards 3",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|"
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Get to Le Paradox",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "I might have missed a Goal here right at needing to open the door, but I'm not sure. Will need to double check."
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again! - Defeat Le Paradox",
+      "region": "Paris - I Smell A Rat",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "victory": true,
+      "_comment": "Either this or clearing the job (the next check) will be the victory location."
+    },
+    {
+      "name": "Paris - Déjà Vu All Over Again!",
+      "region": "Paris - Déjà Vu All Over Again!",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley| AND |Murray| AND |Rioichi| AND |Tennessee Kid| AND |Bob| AND |Sir Galleth| AND |Salim Al-Kupar| AND |Paraglider|",
+      "_comment": "The 'requires' section on these Jobs & Tasks Locations may not be needed here as they are basically redundant with the requirements from the Regions they are a part of. But just to be safe, I'm going to include them here as well anyway."
+    },
+
+    {
+      "name": "TJ - Photo Op - Gather recon photos for Bentley",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "TJ - Photo Op - Take a picture of Geisha house",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "TJ - Photo Op - Photograph El Jefe",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Photo Op",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["Job"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "TJ - Breakout! - Collect all three Samurai Armor pieces",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "TJ - Breakout! - Enter the prison using the Samurai Armor",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "TJ - Breakout! - Break into the prison",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "TJ - Breakout! - Save Rioichi",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "Turning Japanese - Breakout!",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Samurai Costume|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Sneak into the Sushi Shop",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Climb bamboo to get a better vantage point",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Pickpocket the Sushi Knife 1",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Unlock the sushi knife door 1",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Pickpocket the Sushi Knife 2",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Unlock the sushi knife door 2",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Reclaim Rioichi's Sushi Shop",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Pickpocket the Sushi Knife 3",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Unlock the sushi knife door 3",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Sushi House Startup - Reclaim Rioichi's Sushi Shop 2?",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|",
+      "_comment": "Apparently this Goal appears twice in this Job; Need to look into this with the Custom Debug Menu to see if these really are separate or not. (Even if they are, I might still get rid of the first one; this Job already has SOOO many Goal Locations built into it.)"
+    },
+    {
+      "name": "Turning Japanese - Sushi House Startup",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Something's Fishy - Explore The Cave",
+      "region": "Turning Japanese - Something's Fishy",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bentley|"
+    },
+    {
+      "name": "TJ - Something's Fishy - Catch some fish?",
+      "region": "Turning Japanese - Something's Fishy",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bentley|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "TJ - Something's Fishy - Get the fish back to the final cart",
+      "region": "Turning Japanese - Something's Fishy",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bentley|"
+    },
+    {
+      "name": "Turning Japanese - Something's Fishy",
+      "region": "Turning Japanese - Something's Fishy",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Bentley|"
+    },
+    {
+      "name": "TJ - Pretty in Pinker - Enter the hatch on Geisha roof",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Job", "Goal"],
+      "requires": "|Rioichi| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "TJ - Pretty in Pinker - Sneak through the Geisha House",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Job", "Goal"],
+      "requires": "|Rioichi| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "TJ - Pretty in Pinker - Hack the System",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Job", "Goal"],
+      "requires": "|Rioichi| AND |Bentley| AND |Murray|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "TJ - Pretty in Pinker - Entertain the Guards",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Job", "Goal"],
+      "requires": "|Rioichi| AND |Bentley| AND |Murray|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "Turning Japanese - Pretty in Pinker",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["Job"],
+      "requires": "|Rioichi| AND |Bentley| AND |Murray|"
+    },
+    {
+      "name": "TJ - Tiger Tail - Follow El Jefe",
+      "region": "Turning Japanese - Tiger Tail",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray|"
+    },
+    {
+      "name": "Turning Japanese - Tiger Tail",
+      "region": "Turning Japanese - Tiger Tail",
+      "category": ["Job"],
+      "requires": "|Bentley| AND |Murray|"
+    },
+    {
+      "name": "TJ - Spiked Sushi - Explore The Cave and find poison seeds",
+      "region": "Turning Japanese - Spiked Sushi",
+      "category": ["Job", "Goal"],
+      "requires": "|Rioichi|"
+    },
+    {
+      "name": "Turning Japanese - Spiked Sushi",
+      "region": "Turning Japanese - Spiked Sushi",
+      "category": ["Job"],
+      "requires": "|Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Chalktalk?",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Pickpocket the key",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Destroy the dragon heads and unlock the gate",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Reach the Palace",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Defeat the Guards",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Unlock the sword gate",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Pursue El Jefe",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "TJ - Altitude Sickness - Defeat El Jefe",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+    {
+      "name": "Turning Japanese - Altitude Sickness",
+      "region": "Turning Japanese - Altitude Sickness",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Samurai Costume| AND |Murray| AND |Bentley| AND |Rioichi|"
+    },
+
+    {
+      "name": "GWYR - Under Arrest - Deface Toothpick's posters",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "GWYR - Under Arrest - Steal Toothpick's lollipop",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "GWYR - Under Arrest - Look at Toothpick's banner",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "GWYR - Under Arrest - Tear down Toothpick's banner",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Go West Young Raccoon - Under Arrest",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["Job"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get Bentley to the photo op",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Photograph the Prison Tower",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not (will likely remove)"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get Bentley to the photo op 2?",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|",
+      "_comment": "Apparently this Goal appears twice in this Job; Need to look into this with the Custom Debug Menu to see if these really are separate or not."
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Photograph the Arsenal",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not (will likely remove)"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get Bentley to the photo op 3?",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|",
+      "_comment": "Apparently this Goal appears twice in this Job; Need to look into this with the Custom Debug Menu to see if these really are separate or not."
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Photograph the Back Wall",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not (will likely remove)"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Destroy the prison cell Wall",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get Tennessee out of the prison tower",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - What is Tennessee looking at",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Push the blocks around",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Find the TNT for Tennessee",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Find a way across the water",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Solve the Granary block puzzle",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Catch up with Tennessee",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get Tennessee past the fire",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Catch up with Tnnessee (again)",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Use the Jailbird costume Ball Roll",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get to the Prison Yard puzzle",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Solve the Prison Yard block puzzle",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Get to the Presidio back wall",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Disable the floor lasers",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Push the final block into place",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Jailhouse Blues - Put the TNT by the back wall",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume|"
+    },
+    {
+      "name": "Go West Young Raccoon - Jailhouse Blues",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["Job"],
+      "requires": "|Bentley| AND |Sly| AND |Jailbird Costume| AND |Paraglider|",
+      "_comment": "So, this Job technically does NOT require the Paraglider Gadget/Power-Up, but Sly does end up using it in the ending cutscene of the Job, so it makes me want to put it in here anyway. For now I'll put it in, since this Job has A LOT of Goals, and I think it would be fine to require an additional Item like the Paraglider to unlock ALL of these checks."
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Chalktalk?",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Follow Toothpick to the Mine entrance",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Protect Bentley from the Scorpions",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Hack the System",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|",
+      "_comment": "There are seemingly 3 Goals here, but it is hard to tell exactly since we can't open the Select Menu in here; Need to look into this with the Custom Debug Menu to see what is here."
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Open the vault door",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Explore the Vault",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Turn off the floor lasers",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Get out of the vault",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Open the big vault door with Crackshot",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Ride the mine car rails",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Open the big vault door with Crackshot 2",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Ride the mine car rails 2",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Escape from the mines",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Open the big vault door with Crackshot 3",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Cooper for Hire - Escape from the mines 2",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|",
+      "_comment": "It is possible that I MIGHT have missed the 3rd 'Ride the mine car rails' Goal between the 3rd Crackshot door and this Goal; Need to Double check this Job again (ideally with Debug Mode, but not required)."
+    },
+    {
+      "name": "Go West Young Raccoon - Cooper for Hire",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["Job"],
+      "requires": "|Bentley| AND |Murray| AND |Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Get to the Saloon",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Serve the Saloon?",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not (will likely remove)"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Get to the Casino",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Enter the Casino",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Knock the Sarsaparilla vat into place",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Get to the vents",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Saloon Bug - Plant the bug at Toothpick's office",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "Go West Young Raccoon - Saloon Bug",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Blind Date - Follow Toothpick to the Canyon",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Lower the bridge for the Stagecoach",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Catch up to the Stagecoach",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Clear the path for the Stagecoach",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Protect the Stagecoach",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Get to the Furnaces",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Protect the Stagecoach 2",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Get to the Train Graveyard",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Clear the path for the Stagecoach",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Protect the Stagecoach 3",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Catch up to the Stagecoach 2",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Protect the Stagecoach 4",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "GWYR - Blind Date - Lower the bridge for the Stagecoach 2",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid|"
+    },
+    {
+      "name": "Go West Young Raccoon - Blind Date",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["Job"],
+      "requires": "|Tennessee Kid|",
+      "_comment": "There was a little bit of trouble trying to get the exact Goals for this Job the first pass through. Double-check this Job's Goals again, just to be safe!"
+    },
+    {
+      "name": "GWYR - Jail Break - Get to the first river lock dock",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Clear the dock of Steer sharp shooters",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Find the lock control lever",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Get back to the raft",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Get to the second river lock dock",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|",
+      "_comment": "Double check that there is no Goal in-between this one and the next listed Goal."
+    },
+    {
+      "name": "GWYR - Jail Break - Find the lock control lever 2",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Get back to the raft 2",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Get to the Presidio dock",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Get inside the Presidio",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Jail Break - Rescue the Cooper Gang",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job", "Goal"],
+      "requires": "|Tennessee Kid| AND |Carmelita|",
+      "_comment": "Double check that there is no more Goals after this one."
+    },
+    {
+      "name": "Go West Young Raccoon - Jail Break",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["Job"],
+      "requires": "|Tennessee Kid| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Chalktalk?",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Get Murray to the secret boxing match",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Beat up 20 boxing coyotes",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Defeat the boxing champion",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Race to the finish line",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Grand Key Larceny - Win the shooting contest",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "Go West Young Raccoon - Grand Key Larceny",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Sly| AND |Jailbird Costume| AND |Carmelita|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger -Chalktalk??",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Free the van",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Get Bentley to the hacking terminal",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Hack the terminal",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Get the gold off the train",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Get Tennessee into the gold car",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Get the gold off the train 2",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Get to the front of the train",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Introducing Toothpick",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "GWYR - Operation: Gold Digger - Defeat Toothpick",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|"
+    },
+    {
+      "name": "Go West Young Raccoon - Operation: Gold Digger",
+      "region": "Go West Young Raccoon - Operation: Gold Digger",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Murray| AND |Carmelita| AND |Bentley| AND |Tennessee Kid| AND |Jailbird Costume|",
+      "_comment": "Need to double check that I got all of the Goals listed here in this Job"
+    },
+    
+    {
+      "name": "CCR - Stone Age Reconnaissance - Chalktalk?",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "CCR - Stone Age Reconnaissance - Take photos in the village",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "CCR - Stone Age Reconnaissance - Investigate the arena",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "CCR - Stone Age Reconnaissance - Photograph The Grizz",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["Job"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Sneak into the Arena",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Enter the crawl space",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Approach the Bridge",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Sneak above the Arena Gate",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Locate the Sabertooth Costume",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Pickpocket the door key",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Open the Gate",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Acquire the Sabertooth Costume",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Walk to Pounce the Post",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Pounce the Post",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Sneak past fighters",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Pounce the Guard",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "CCR - Unexpected Ties - Free Caveman Cooper",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Unexpected Ties",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Paraglider| AND |Sabertooth Costume|",
+      "_comment": "Need to double check that I got all of the Goals listed here in this Job; Also try to find out what happens when you try to play this job without the Paraglider."
+    },
+    {
+      "name": "CCR - Getting Stronger - Talk to Murray",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["Job", "Goal"],
+      "requires": "|Bob|"
+    },
+    {
+      "name": "CCR - Getting Stronger - Talk to Murray",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["Job", "Goal"],
+      "requires": "|Bob|"
+    },
+    {
+      "name": "CCR - Getting Stronger - Train with Murray",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["Job", "Goal"],
+      "requires": "|Bob|",
+      "_comment": "Need to double check that I got all of the Goals listed here in this Job; There are cutscenes depicting Bob getting gold medals for each of the minigames in this Job, so I want to see if any of those are actually listed in this game's 'DAG'. Plus, there is the training montage after doing each minigame individually where you do them all at once back to back, which likely could also be a hidden task."
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Getting Stronger",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["Job"],
+      "requires": "|Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Defeat Dodo Birds",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Climb the Mountain",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Wall Smash",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Wall Leap",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Wall Slide",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Enter the Pipe",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Enter the Pipe",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Find the Temporal Sprocket",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Avoid the Eggs",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Continue up the mountain",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Grab Van Piece",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "CCR - Going Up - Climb but don't wake the babies",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Bob|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Going Up",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Bob|",
+      "_comment": "Double check that these Goals are correct."
+    },
+    {
+      "name": "CCR - Starving Starving Hippo - Squeeze the Penguins",
+      "region": "Clan of the Cave Raccoon - Starving Starving Hippo",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray|",
+      "_comment": "Need to double check that I got all of the Goals listed here in this Job; There are 5 penguins to squeeze which could all be considered tasks/goals. It is not too bad if not, since the requirements for this Job are so light."
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Starving Starving Hippo",
+      "region": "Clan of the Cave Raccoon - Starving Starving Hippo",
+      "category": ["Job"],
+      "requires": "|Murray|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Find The Grizz",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Solve the Sculpture Room puzzle",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Navigate the tunnel and avoid the eggs",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Collect the gems from the guards",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Use the gems to open the door",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Locate The Grizz through the tunnel",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Ice Ice Bentley - Tag The Grizz",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["Job"],
+      "requires": "|Bentley|"
+    },
+    {
+      "name": "CCR - Duty Calls - Follow The Grizz",
+      "region": "Clan of the Cave Raccoon - Duty Calls",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Duty Calls",
+      "region": "Clan of the Cave Raccoon - Duty Calls",
+      "category": ["Job"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Chalktalk?",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Enter the Distribution Area",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Jump on the Conveyor Belt",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Navigate to the First Egg Vat",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Destroy the First Egg Vat",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Navigate to the next Egg Vat",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Hack the Hammers",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Navigate to the next Egg Vat 2",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|",
+      "_comment": "Double check that this task/goal is either different or the same as the previous navigate next egg vat goal."
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Destroy the Second Egg Vat",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Loosen the valves",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Activate the Egg Transporters",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Take out the Foreman",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "CCR - Operation: Jurassic Thievery - Defeat The Grizz",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|"
+    },
+    {
+      "name": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "region": "Clan of the Cave Raccoon - Operation: Jurassic Thievery",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley| AND |Bob| AND |Paraglider| AND |Murray| AND |Carmelita|",
+      "_comment": "Decide on if this Job should require the Playable Carmelita Item or not. I mean, you don't play as her, but she is present in the mission, which was enough for me to include other characters in other Jobs, plus you do unlock her right before this Operation in the vanilla base game, PLUS plus it is the very last Job in this Episode. I'm leaning towards yes atm."
+    },
+
+    {
+      "name": "OMM - Shopping Spree - Eavesdrop on the guards 1?",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Enter the Tavern",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Find the Metal material",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Exit the Tavern",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Eavesdrop on the guards 2?",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Apparently this Goal appears twice in this Job; Need to look into this with the Custom Debug Menu to see if these really are separate or not. (Even if they are, I might still get rid of the first ones; this Job already has SOOO many Goal Locations built into it.)"
+    },
+    {
+      "name": "OMM - Shopping Spree - Enter the Bakery",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Hack the Terminal",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not. From seeing the notifications at the top of the screen, it is possible that there are multiple Goals here."
+    },
+    {
+      "name": "OMM - Shopping Spree - Find the Wood material",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Exit the Bakery",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Eavesdrop on the guards 3?",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Apparently this Goal appears twice in this Job; Need to look into this with the Custom Debug Menu to see if these really are separate or not. (Even if they are, I might still get rid of the first ones; this Job already has SOOO many Goal Locations built into it.)"
+    },
+    {
+      "name": "OMM - Shopping Spree - Find the Leather material",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shopping Spree - Enter the Shoemaker",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "Of Mice and Mechs - Shopping Spree",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Juggling Act - Climb the tower",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Juggling Act - Switch to the Archer Costume",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Juggling Act - Grab an arrow",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Juggling Act - Shoot the target",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Juggling Act - Enter the Circus Tent",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Juggling Act - Find Sir Galleth",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "Of Mice and Mechs - Juggling Act",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Cane Swipe - Take a photo of the Black Knight",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Cane Swipe - Take a photo of the cane case",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Cane Swipe - Take out the guards",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Cane Swipe - Hack the cane case",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "Of Mice and Mechs - Cane Swipe",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Go to the first tower",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Break the first balloon",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Go to the second tower",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Break the second balloon",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Go to the third tower",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Eye in the Sky - Break the third balloon",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "Of Mice and Mechs - Eye in the Sky",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["Job"],
+      "requires": "|Sir Galleth|"
+    },
+    {
+      "name": "OMM - Mechanical Menace - Find the Moat Monster's Lair",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth| AND |Carmelita|"
+    },
+    {
+      "name": "OMM - Mechanical Menace - Find the Moat Monster",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth| AND |Carmelita|"
+    },
+    {
+      "name": "OMM - Mechanical Menace - Unplug the Moat Monster",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth| AND |Carmelita|"
+    },
+    {
+      "name": "OMM - Mechanical Menace - Defeat the Moat Monster",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["Job", "Goal"],
+      "requires": "|Sir Galleth| AND |Carmelita|"
+    },
+    {
+      "name": "Of Mice and Mechs - Mechanical Menace",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["Job"],
+      "requires": "|Sir Galleth| AND |Carmelita|"
+    },
+    {
+      "name": "OMM - Short Supply - Chalktalk?",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "OMM - Short Supply - Enter the Tavern",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Destroy the machines",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Enter the Shoemaker",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Locate the shutdown switch",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|",
+      "_comment": "Need to double check the goals just before this one; I may have missed one just before this. I probably didn't, but I should double check."
+    },
+    {
+      "name": "OMM - Short Supply - ?Hack the Computer?",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|",
+      "_comment": "Need to double check if there is a goal here using the custom debug menu mod."
+    },
+    {
+      "name": "OMM - Short Supply - Enter the Bakery",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Find a way to the upper floor",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Disable all three nodes",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Short Supply - Escape the Bakery",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "Of Mice and Mechs - Short Supply",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Bentley| AND |Sir Galleth|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Follow the Black Knight 1",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Enter the Blacksmith",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Follow the Black Knight 2",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Normally for all of these other Goals that have the same name as each other, I put into question whether we should treat them all as separate, individual goals or as a single, collective goal. But, for this case specifically, because we are both using a different character AND are loaded intp a different map, I'm willing to call these two similar Goals separate no matter what."
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Hack the gate 1",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Move to the next room 1",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Follow the Black Knight 3",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Ok, NOW for this 3rd Goal it is a bit questionable, b/c while #'s 2 & 3 are different enough from 1, #'s 2 & 3 themselves are very similar to each other, where I would want to check these with the Custom Debug Menu."
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Hack the gate 2",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Similar situation as to the Sushi House Startup Job."
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Move to the next room 2",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Shell Shocked Heart - Follow the Black Knight 4",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Bentley|",
+      "_comment": "Same note for this 4th following Goal as the 3rd."
+    },
+    {
+      "name": "Of Mice and Mechs - Shell Shocked Heart",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Hard Target - Gather three fire bulbs",
+      "region": "Of Mice and Mechs - Hard Target",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Sire Galleth| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Hard Target - Go to the archery game",
+      "region": "Of Mice and Mechs - Hard Target",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Sire Galleth| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Hard Target - Shoot the targets",
+      "region": "Of Mice and Mechs - Hard Target",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Sire Galleth| AND |Archer Costume|"
+    },
+    {
+      "name": "Of Mice and Mechs - Hard Target",
+      "region": "Of Mice and Mechs - Hard Target",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Sire Galleth| AND |Archer Costume|"
+    },
+    {
+      "name": "OMM - Operation: Mousetrap - Chalktalk?",
+      "region": "Of Mice and Mechs - Operation: Mousetrap",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Sir Galleth| AND |Carmelita| AND |Bentley|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "OMM - Operation: Mousetrap - Defeat the Mega Knight",
+      "region": "Of Mice and Mechs - Operation: Mousetrap",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Sir Galleth| AND |Carmelita| AND |Bentley|"
+    },
+    {
+      "name": "OMM - Operation: Mousetrap - Defeat the Black Knight",
+      "region": "Of Mice and Mechs - Operation: Mousetrap",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Sir Galleth| AND |Carmelita| AND |Bentley|",
+      "_comment": "No actual Goal is visible here, but I assume that the Mega Knight is different than the Black Knight, so there should be an additional goal here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "Of Mice and Mechs - Operation: Mousetrap",
+      "region": "Of Mice and Mechs - Operation: Mousetrap",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Sly| AND |Archer Costume| AND |Sir Galleth| AND |Carmelita| AND |Bentley|"
+    },
+    
+    {
+      "name": "FT - Lost and Found - Enter the Lamp Shop",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "FT - Lost and Found - Find Clues in Lamp Shop",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "FT - Lost and Found - Photograph Strange Door",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "FT - Lost and Found - Exit the Lamp Shop",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "FT - Lost and Found - Find Clues to Salim",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|",
+      "_comment": "This is seemingly the first non-linear section of the game, where the player can complete the three Tasks for this Goal in any order rather than a set oarder by the devs. Idk why the rest of the game is not like this, but whatever. Will definately want to look at these tasks in the custom debug menu just for curiosity's sake to see what makes this different to the rest. Perhaps it could be possible to apply what was done here to other Jobs as well? I highly doubt it, but that would be cool if possible."
+    },
+    {
+      "name": "FT - Lost and Found - Go Talk to Salim al Kupar",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Forty Thieves - Lost and Found",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["Job"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "FT - Open Sesame - ChalkTalk?",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "FT - Open Sesame - Collect Flawless Gems",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|",
+      "_comment": "Another example of being able to complete any of the given Tasks for a Goal in any order the player chooses, not in a dev decided linear order."
+    },
+    {
+      "name": "FT - Open Sesame - Deliver the Gems",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Open Sesame - Use the Costume to get under the Gate 1",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Open Sesame - Destroy Gears with Sword 1",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Open Sesame - Follow Le Paradox and Miss Decibel",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|",
+      "_comment": "This COULD be multiple Goals that are all named the same thing, or it could just be a single Goal. Will want to use the Custom Dev Debug Menu to look into and find out."
+    },
+    {
+      "name": "FT - Open Sesame - Use the Costume to get under the Gate 2",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Open Sesame - Destroy Gears with Sword 2",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Open Sesame - Enter the Tent in Costume",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "Forty Thieves - Open Sesame",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Rug Rats - Crawl into Carpet Shop",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - Rug Rats - Find a way into the Palace Tower",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - Rug Rats - Use Mechanism to Raise Pole",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - Rug Rats - Climb to the top of the Palace Tower",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|",
+      "_comment": "I MIGHT have missed a Goal inbetween this one and the last. I highly doubt it, but I would like to double check at least."
+    },
+    {
+      "name": "FT - Rug Rats - Hack the Computer Terminal",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|",
+      "_comment": "I believe I saw a 2nd Goal here of 'Reach the Goal before time runs out', but I feel like that is redundant with the hacking the computer terminal goal. Plus, I can't open the Select Button Menu during the hacking mini-games to check what the listed Goal currently is. So would still be a decent idea to check the Goals here w/ the custom Debug Mod Menu."
+    },
+    {
+      "name": "Forty Thieves - Rug Rats",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["Job"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Raise Sunken Ship 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Cavern 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Sneak Under Thief Door 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Water Trap 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Sneak Under Thief Door 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Water Trap 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Sneak Under Thief Door 3",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Destroy Gears with Sword 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Cavern 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Raise Sunken Ship 2 (Fake)",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|",
+      "_comment": "Ok, there are A LOT of repeating and Similar Goals in this Job. I will need to decide on if all of these should count as individual Goals or as single Goals. Will want to look at it with the Custom Dev Debug Menu. In addition, this Goal is not actually real, since hopping onto the lever will immedeately swap you over to the cannon for the next Goal, so for this Goal Specifically I just might not include this one specifically. But again, we'll see."
+    },
+    {
+      "name": "FT - Copy Cats - Destroy Fortress Cannons 1",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Raise Sunken Ship 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Cavern 3",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Ship",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Don't Wake Up the Guards",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Destroy Gears with Sword 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Navigate through Cavern 4",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Raise Sunken Ship 3 (Fake)",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|",
+      "_comment": "Yeah, after seeing just how many Goals there are in this Job (w/o using the Custom Debug Menu) I've come to the conclusion that there are just TOO MANY checks in this one Job. It is like my Sly 2 Tasksanity Test world where EVERY DAG Task was a check, which don't get me wrong, it was fun, but was still WAY too many checks for each job. With how this Job turned out and is structured, I only want to put in each of these Goals once, AND WITH THAT BEING THE CASE, I believe this shall inform the rest of how the rest of the APWorld for this game shall be structured. No more Goal X 1, 2, & 3, just 1 Goal that requires all 3 to be done."
+    },
+    {
+      "name": "FT - Copy Cats - Destroy Fortress Cannons 2",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Raise Sunken Ship 3",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Climb Ship before it Sinks",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Copy Cats - Hack the Computer Terminal",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job", "Goal"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|",
+      "_comment": "Also another Goal here during the Hack saying to reach the Docking Gate, but going to ignore it and keep it as just Hacking the Computer Terminal."
+    },
+    {
+      "name": "Forty Thieves - Copy Cats",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["Job"],
+      "requires": "|Murray| AND |Sly| AND |Thief Costume| AND |Bentley|"
+    },
+    {
+      "name": "FT - Up In Smoke - Fly to the Mine Turret 1",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Smoke Bomb the Targets 1",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Fly to the Mine Turret 2",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Smoke Bomb the Targets 2",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Fly to the Mine Turret 3",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Smoke Bomb the Targets 3",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Up In Smoke - Rescue The Lion",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job", "Goal"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|",
+      "_comment": "Actually Hacking here, but will not add another, separate Goal for that."
+    },
+    {
+      "name": "Forty Thieves - Up In Smoke",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["Job"],
+      "requires": "|Bentley| AND |Sly| AND |Salim Al-Kupar| AND |Thief Costume|"
+    },
+    {
+      "name": "FT - Heavy Metal Meltdown - Sneak into Library",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - Heavy Metal Meltdown - Plant Radios",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|",
+      "_comment": "Yet another Goal specifically in this Episode that lets the Player complete the Tasks in any order."
+    },
+    {
+      "name": "FT - Heavy Metal Meltdown - Shoot Radios with Transmitter Darts",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|",
+      "_comment": "Yet another Goal specifically in this Episode that lets the Player complete the Tasks in any order."
+    },
+    {
+      "name": "FT - Heavy Metal Meltdown - Place Bug on Miss Decibel's Desk",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Job", "Goal"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "Forty Thieves - Heavy Metal Meltdown",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["Job"],
+      "requires": "|Salim Al-Kupar| AND |Bentley|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Chalktalk?",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|",
+      "_comment": "No actual Goal is visible here; Need to look into this with the Custom Debug Menu to see if anything is here or not"
+    },
+    {
+      "name": "FT - All Rolled Up! - Enter the Lamp Shop",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Bellydance",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|",
+      "_comment": "No Visible Goal here, can't open the Select Menu during the Minigame, but this should very likely be a Goal regardless. Will want to check it with the Custom Debug Menu anyway though."
+    },
+    {
+      "name": "FT - All Rolled Up! - Follow the Guard",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Lead the Guards to the Air Duct",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Disable the Laser Gate",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Hack the Computer Terminal",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Destroy Laser Turrets",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Pursue Miss Decibel 1",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Defeat Miss Decibel 1",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Pursue Miss Decibel 2",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Defeat Miss Decibel 2",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Pursue Miss Decibel 3",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Defeat Miss Decibel 3",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Pursue Miss Decibel 4",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "FT - All Rolled Up! - Defeat Miss Decibel 4",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job", "Goal"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+    {
+      "name": "Forty Thieves - All Rolled Up!",
+      "region": "Forty Thieves - All Rolled Up!",
+      "category": ["Job"],
+      "requires": "|Sly| AND |Carmelita| AND |Bentley| AND |Murray| AND |Salim Al-Kupar| AND |Thief Costume| AND |Paraglider|"
+    },
+
+    {
+      "name": "ThiefNet Sly 1",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:1| AND (|Samurai Dagger| OR |Old Sheriff Badge| OR |Australian Fossil Necklace| OR |Grizz's Crown| OR |Gold Arabian Coin|)"
+    },
+    {
+      "name": "ThiefNet Sly 2",
+      "region": "Turning Japanese - Breakout!",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Sly 3",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Sly 4",
+      "region": "Turning Japanese - Sushi House Startup",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Sly 5",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Sly 6",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Sly 7",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:5|"
+    },
+    {
+      "name": "ThiefNet Sly 8",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:10|"
+    },
+    {
+      "name": "ThiefNet Sly 9",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Sly 10",
+      "region": "Clan of the Cave Raccoon - Duty Calls",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Sly 11",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:5|"
+    },
+    {
+      "name": "ThiefNet Sly 12",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Sly 13",
+      "region": "Of Mice and Mechs - Hard Target",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Sly 14",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Sly 15",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:10|"
+    },
+    {
+      "name": "ThiefNet Sly 16",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Murray 1",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Murray 2",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4| AND (|Samurai Dagger| OR |Old Sheriff Badge| OR |Australian Fossil Necklace| OR |Grizz's Crown| OR |Gold Arabian Coin|)"
+    },
+    {
+      "name": "ThiefNet Murray 3",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3|"
+    },
+    {
+      "name": "ThiefNet Murray 4",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Murray 5",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Murray 6",
+      "region": "Go West Young Raccoon - Cooper for Hire",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Murray 7",
+      "region": "Go West Young Raccoon - Jail Break",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:10|"
+    },
+    {
+      "name": "ThiefNet Murray 8",
+      "region": "Go West Young Raccoon - Grand Key Larceny",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|"
+    },
+    {
+      "name": "ThiefNet Murray 9",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Murray 10",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Murray 11",
+      "region": "Clan of the Cave Raccoon - Going Up",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Murray 12",
+      "region": "Clan of the Cave Raccoon - Starving Starving Hippp",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Murray 13",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Murray 14",
+      "region": "Of Mice and Mechs - Juggling Act",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Murray 15",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Murray 16",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Murray 17",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Murray 18",
+      "region": "Forty Thieves - Rug Rats",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:10|"
+    },
+    {
+      "name": "ThiefNet Murray 19",
+      "region": "Forty Thieves - Copy Cats",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Murray 20",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Bentley 1",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3| AND (|Samurai Dagger| OR |Old Sheriff Badge| OR |Australian Fossil Necklace| OR |Grizz's Crown| OR |Gold Arabian Coin|)"
+    },
+    {
+      "name": "ThiefNet Bentley 2",
+      "region": "Turning Japanese - Photo Op",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3|"
+    },
+    {
+      "name": "ThiefNet Bentley 3",
+      "region": "Turning Japanese - Pretty in Pinker",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:2|",
+      "_comment": "This ThiefNet Location MIGHT actually be unlocked after doing BOTH Pretty in Pinker & Something's Fishy but in either order. Need to double check if it is only Pretty in Pinker or both Jobs. Judging by how Up In Smoke & Copy Cats seem to work, it may not be both and it is just the 1 specific Job, but we'll see after some actual testing of this."
+    },
+    {
+      "name": "ThiefNet Bentley 4",
+      "region": "Turning Japanese - Tiger Tail",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3|",
+      "_comment": "This ThiefNet Location MIGHT actually be unlocked after doing BOTH Tiger Tail & Spiked Sushi but in either order. Need to double check if it is only Tiger Tail or both Jobs. Judging by how Up In Smoke & Copy Cats seem to work, it may not be both and it is just the 1 specific Job, but we'll see after some actual testing of this."
+    },
+    {
+      "name": "ThiefNet Bentley 5",
+      "region": "Go West Young Raccoon - Under Arrest",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Bentley 6",
+      "region": "Go West Young Raccoon - Jailhouse Blues",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:9|"
+    },
+    {
+      "name": "ThiefNet Bentley 7",
+      "region": "Go West Young Raccoon - Saloon Bug",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:5|"
+    },
+    {
+      "name": "ThiefNet Bentley 8",
+      "region": "Clan of the Cave Raccoon - Stone Age Reconnaissance",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:8|"
+    },
+    {
+      "name": "ThiefNet Bentley 9",
+      "region": "Clan of the Cave Raccoon - Getting Stronger",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Bentley 10",
+      "region": "Clan of the Cave Raccoon - Starving Starving Hippo",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:12|"
+    },
+    {
+      "name": "ThiefNet Bentley 11",
+      "region": "Clan of the Cave Raccoon - Ice Ice Bentley",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Bentley 12",
+      "region": "Of Mice and Mechs - Shopping Spree",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Bentley 12",
+      "region": "Of Mice and Mechs - Cane Swipe",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3|"
+    },
+    {
+      "name": "ThiefNet Bentley 13",
+      "region": "Of Mice and Mechs - Short Supply",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Bentley 14",
+      "region": "Of Mice and Mechs - Shell Shocked Heart",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:6|"
+    },
+    {
+      "name": "ThiefNet Bentley 15",
+      "region": "Forty Thieves - Lost and Found",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:10|"
+    },
+    {
+      "name": "ThiefNet Bentley 16",
+      "region": "Forty Thieves - Open Sesame",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:4|"
+    },
+    {
+      "name": "ThiefNet Bentley 17",
+      "region": "Forty Thieves - Up In Smoke",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:5|"
+    },
+    {
+      "name": "ThiefNet Carmelita 1",
+      "region": "Go West Young Raccoon - Blind Date",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:1|"
+    },
+    {
+      "name": "ThiefNet Carmelita 2",
+      "region": "Clan of the Cave Raccoon - Unexpected Ties",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:3|"
+    },
+    {
+      "name": "ThiefNet Carmelita 3",
+      "region": "Of Mice and Mechs - Eye in the Sky",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:5|"
+    },
+    {
+      "name": "ThiefNet Carmelita 4",
+      "region": "Of Mice and Mechs - Mechanical Menace",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:7|"
+    },
+    {
+      "name": "ThiefNet Carmelita 5",
+      "region": "Forty Thieves - Heavy Metal Meltdown",
+      "category": ["ThiefNet"],
+      "requires": "|Coins:12|"
+    },
+
+    {
+      "name": "Pickpocket Loot - Swiss Cheese",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|)"
+    },
+    {
+      "name": "Pickpocket Loot - Gas Grenade",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|)"
+    },
+    {
+      "name": "Pickpocket Loot - Tomato Juice Box",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|)",
+      "_comment": "For these first 3 pieces of Loot, they can be obtained from the Gas Rat Guards. While they are primarily available within the Paris Episode, they can be found in a few other Jobs throughout the game. The following is the list of Jobs that these guards can be found in; use this list to determine the requirements for being able to reach these checks: I Smell A Rat, Pretty in Pinker, Spiked Sushi, Altitude Sickness, Operation: Gold Digger, Ice Ice Bentley, Short Supply, All Rolled Up!, & Déjà Vu All Over Again!. Not all of these Jobs will allow us to Pickpocket these guards, primarily when we encounter them in a fight, but this is at least all of the locations they appear in."
+    },
+    {
+      "name": "Pickpocket Loot - Kabuki Mask",
+      "region": "Turning Japanese",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Rioichi|"
+    },
+    {
+      "name": "Pickpocket Loot - Mahjong Tile",
+      "region": "Turning Japanese",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Rioichi|"
+    },
+    {
+      "name": "Pickpocket Loot - Ivory Chopstick",
+      "region": "Turning Japanese",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Rioichi|"
+    },
+    {
+      "name": "Pickpocket Loot - Gold Nugget",
+      "region": "Go West Young Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Tennessee Kid|"
+    },
+    {
+      "name": "Pickpocket Loot - Deputy Badge",
+      "region": "Go West Young Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Tennessee Kid|"
+    },
+    {
+      "name": "Pickpocket Loot - Silver Belt Buckle",
+      "region": "Go West Young Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Tennessee Kid|"
+    },
+    {
+      "name": "Pickpocket Loot - Lava Rock Spearhead",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Bob|",
+      "_comment": "Confirm that Bob can pickpocket (I don't think he can)"
+    },
+    {
+      "name": "Pickpocket Loot - Amber Fossil",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Bob|",
+      "_comment": "Confirm that Bob can pickpocket (I don't think he can)"
+    },
+    {
+      "name": "Pickpocket Loot - Tribal Penguin Mask",
+      "region": "Clan of the Cave Raccoon",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Bob|",
+      "_comment": "Confirm that Bob can pickpocket (I don't think he can)"
+    },
+    {
+      "name": "Pickpocket Loot - Pocket Watch",
+      "region": "Of Mice and Mechs",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Sir Galleth|"
+    },
+    {
+      "name": "Pickpocket Loot - Paltinum Gear",
+      "region": "Of Mice and Mechs",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Sir Galleth|"
+    },
+    {
+      "name": "Pickpocket Loot - Emerald Dragon Eye",
+      "region": "Of Mice and Mechs",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Sir Galleth|"
+    },
+    {
+      "name": "Pickpocket Loot - Pearl Earring",
+      "region": "Forty Thieves",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Salim Al-Kupar|"
+    },
+    {
+      "name": "Pickpocket Loot - Scorpion Tail",
+      "region": "Forty Thieves",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Salim Al-Kupar|"
+    },
+    {
+      "name": "Pickpocket Loot - Ruby Ring",
+      "region": "Forty Thieves",
+      "category": ["Pickpocket Loot"],
+      "requires": "|Sly| OR |Bentley| OR (|Murray| AND |Looty Shake|) OR |Salim Al-Kupar|"
+    },
+
+    {
+      "name": "Turning Japanese - Table Tennis Score 1",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|",
+      "_comment": "For all of these, I wanna make it so that Sly is required for all of these, and if you also have Bentley then you're allowed to play the Table Tennis game in 2 player"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 2",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 3",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 4",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 5",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 6",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 7",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 8",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 9",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 10",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+    {
+      "name": "Turning Japanese - Table Tennis Score 11",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Table Tennis"],
+      "requires": "|Sly|"
+    },
+
+    {
+      "name": "Turning Japanese - Arcade Machine High Score #5",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasure - (TJ):12|"
+    },
+    {
+      "name": "Turning Japanese - Arcade Machine High Score #4",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasures - (TJ):12|"
+    },
+    {
+      "name": "Turning Japanese - Arcade Machine High Score #3",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasures - (TJ):12|"
+    },
+    {
+      "name": "Turning Japanese - Arcade Machine High Score #2",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasures - (TJ):12|"
+    },
+    {
+      "name": "Turning Japanese - Arcade Machine High Score #1",
+      "region": "Turning Japanese",
+      "category": ["Hideout Game", "Arcade Machine"],
+      "requires": "|@Treasures - (TJ):12|"
+    },
+  ]
+}

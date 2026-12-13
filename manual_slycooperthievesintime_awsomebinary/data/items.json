@@ -1,0 +1,755 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "comment": "#test",
+  "data": [
+    {
+      "name": "Coins",
+      "progression_skip_balancing": true,
+      "category": ["Coin"],
+      "count": 12
+    },
+    
+    {
+      "name": "Clue Bottle - Turning Japanese",
+      "progression": true,
+      "category": ["Clue Bottle"],
+      "count": "30"
+    },
+    {
+      "name": "Clue Bottle - Go West Young Raccoon",
+      "progression": true,
+      "category": ["Clue Bottle"],
+      "count": "30"
+    },
+    {
+      "name": "Clue Bottle - Clan of the Cave Raccoon",
+      "progression": true,
+      "category": ["Clue Bottle"],
+      "count": "30"
+    },
+    {
+      "name": "Clue Bottle - Of Mice and Mechs",
+      "progression": true,
+      "category": ["Clue Bottle"],
+      "count": "30"
+    },
+    {
+      "name": "Clue Bottle - Forty Thieves",
+      "progression": true,
+      "category": ["Clue Bottle"],
+      "count": "30"
+    },
+
+    {
+      "name": "Golden Teapot",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "The Ninja Cookbook",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Jade Samurai Hemlet",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Jade Peach",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Lucky Neko",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Meditation Turtle",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Gyro Slicer 2000",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Dragon Claw Statue",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Samurai Warrior",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Raccoon Daruma",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Golden Lion Statue",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+    {
+      "name": "Tales of a Samurai Hippo Commic",
+      "progression": true,
+      "category": ["Treasure", "Treasure (TJ)"]
+    },
+
+    {
+      "name": "Coopergiwa's Gold Magnet",
+      "useful": true,
+      "category": ["Safe Treasure", "Useful"],
+      "_comment": "Change each Treasure into Progression when all Costumes are obtainable."
+    },
+    
+    {
+      "name": "Sly Mask",
+      "progression": true,
+      "category": ["Sly Mask"],
+      "count": "60",
+      "_comment": "Increase to 60 later. Only 11 of these are in Ep1, and only 10 of them are accessible with only Ep1 logic."
+    },
+
+    {
+      "name": "Radar",
+      "useful": true,
+      "category": ["Useful"]
+    },
+
+    {
+      "name": "Eiffel Tower",
+      "progression": true,
+      "category": ["Episode"]
+    },
+    {
+      "name": "Samurai Dagger",
+      "progression": true,
+      "category": ["Episode"]
+    },
+    {
+      "name": "Old Sheriff Badge",
+      "progression": true,
+      "category": ["Episode"]
+    },
+    {
+      "name": "Australian Fossil Necklace",
+      "progression": true,
+      "category": ["Episode"]
+    },
+    {
+      "name": "Grizz's Crown",
+      "progression": true,
+      "category": ["Episode"]
+    },
+    {
+      "name": "Gold Arabian Coin",
+      "progression": true,
+      "category": ["Episode"]
+    },
+
+    {
+      "name": "Sly",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Murray",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Bentley",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Rioichi",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Tennessee Kid",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Bob",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Sir Galleth",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Salim Al-Kupar",
+      "progression": true,
+      "category": ["Character"]
+    },
+    {
+      "name": "Carmelita",
+      "progression": true,
+      "category": ["Character"]
+    },
+
+    {
+      "name": "Monkey Paraglider",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Camo Paraglider",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Ultimate Sly",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Ultimate Bentley",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Ultimate Murray",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Ultimate Carmelita",
+      "filler": true,
+      "category": ["Extra", "Unlockable", "Cosmetic"]
+    },
+    {
+      "name": "Ratchet's Wrench",
+      "useful": true,
+      "category": ["Extra", "Unlockable", "Cosmetic", "Useful"]
+    },
+    {
+      "name": "Cole's Amp",
+      "useful": true,
+      "category": ["Extra", "Unlockable", "Cosmetic", "Useful"]
+    },
+
+    {
+      "name": "Amnesia? Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Bentley's Lab Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "The Murray Demolition Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Paris Escape Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Turning Japanese Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Estupido Rata Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "No No Bad Kitten Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Go West Young Raccoon Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Framed Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Timenapped Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Blind Jump Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Clan Of The Cave Raccoon Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Large And In Charge Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "You Choppy Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "New Found Respect Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Of Mice And Mechs Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "The Time Is Now Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Shellshocked Heart Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Recycled Trash Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Forty Thieves Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Noise Pollution Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Hold...That...Blimp! Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Family Misfortunes Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Where Is Sly? Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+    {
+      "name": "Credits Cinematic",
+      "filler": true,
+      "category": ["Extra", "Cinematic"]
+    },
+
+    {
+      "name": "Altitude Sickness Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Toothpick's Vault Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Grand Key Larceny Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Gold Digger Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Stone Age Reconnaissance Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Jurassic Thievery Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Short Supply Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Mousetrap Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Special Delivery Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "All Rolled Up Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+    {
+      "name": "Déjà Vu Chalk Talk",
+      "filler": true,
+      "category": ["Extra", "Chalk Talk"]
+    },
+
+    {
+      "name": "Samurai Costume",
+      "progression": true,
+      "category": ["Costume", "Power-Up"]
+    },
+    {
+      "name": "Jailbird Costume",
+      "progression": true,
+      "category": ["Costume", "Power-Up"]
+    },
+    {
+      "name": "Sabertooth Costume",
+      "progression": true,
+      "category": ["Costume", "Power-Up"]
+    },
+    {
+      "name": "Archer Costume",
+      "progression": true,
+      "category": ["Costume", "Power-Up"]
+    },
+    {
+      "name": "Thief Costume",
+      "progression": true,
+      "category": ["Costume", "Power-Up"]
+    },
+
+    {
+      "name": "Paraglider",
+      "progression": true,
+      "category": ["Power-Up"]
+    },
+    {
+      "name": "Mega Charge Attack (Sly)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Cane Swat Combo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Silent Obliteration",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Rail Sprint",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Steerable Cane Spin",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Smoke Bomb",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Meter Recharger (Sly)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Run While Charging (Sly)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Flash Bomb",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Moving Pickpocket (Sly)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Sprint While Charging (Sly)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Cane Push",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Paraglider Dive Attack",
+      "useful": true,
+      "category": ["Power-Up", "Useful"],
+      "_comment": "Will need to look into how this and the Paraglider interact with each other."
+    },
+    {
+      "name": "Silent Sprint",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Air Smash",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    
+    {
+      "name": "Elbo El Drop'o Combo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Mega Charge Attack (Murray)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "El Drop'o",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Looty Shake",
+      "Progression": true,
+      "category": ["Power-Up"]
+    },
+    {
+      "name": "Steerable Fist Spin",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Clothesline",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Juggernaut Throw",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Fists of Flame",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Run While Charging (Murray)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Raging Inferno Flop",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Light as a Feather",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Dukes of Dynamite",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Sprint While Charging (Murray)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Clothesline a lo Macho",
+      "useful": true,
+      "category": ["Power-Up", "Useful"],
+      "_comment": "Will need to look into how this and regular Clothesline interact with each other."
+    },
+    {
+      "name": "Diablo Fire Slam",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Licks of Lightning",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Cuffs of Confusion",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Meter Recharger (Murray)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Mega Stomp",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "El Drop'o a lo Macho",
+      "useful": true,
+      "category": ["Power-Up", "Useful"],
+      "_comment": "Will need to look into how this and regular El Drop'o interact with each other."
+    },
+    
+    {
+      "name": "Sleep Ammo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Adrenaline Burst",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Bomb Kick",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Shock Ammo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Trigger Bomb",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Heat Seeking",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Confusion Ammo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Multi Bomb",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Throwing Shield",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Bomb Blast v2.0",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Shrink Ammo",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Scorching Hover Pack",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Bomb Drop v2.0",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Bend it like Bentley",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Homing Darts",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Meter Recharger (Bentley)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Adrenaline Burst Plus",
+      "useful": true,
+      "category": ["Power-Up", "Useful"],
+      "_comment": "Will need to look into how this and regular Adrenaline Burst interact with each other."
+    },
+    {
+      "name": "Moving Pickpocket (Bentley)",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    
+    {
+      "name": "Auto Fire",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Charge Shot",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Stun Shot",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Triple Shot",
+      "useful": true,
+      "category": ["Power-Up", "Useful"]
+    },
+    {
+      "name": "Super Jump",
+      "useful": true,
+      "category": ["Power-Up", "Useful"],
+      "_comment": "Will want to test if unlocking this will give access to any new locations. If so, then this should be changed to Progression instead of Useful."
+    }
+  ]
+}
